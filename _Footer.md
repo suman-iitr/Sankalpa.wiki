@@ -1,0 +1,1 @@
+The hands that help are holier than the lips that pray
